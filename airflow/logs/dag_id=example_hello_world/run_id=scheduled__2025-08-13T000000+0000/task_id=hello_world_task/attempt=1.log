@@ -1,0 +1,14 @@
+[2025-08-14T00:20:13.687+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: example_hello_world.hello_world_task scheduled__2025-08-13T00:00:00+00:00 [queued]>
+[2025-08-14T00:20:13.701+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: example_hello_world.hello_world_task scheduled__2025-08-13T00:00:00+00:00 [queued]>
+[2025-08-14T00:20:13.702+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2025-08-14T00:20:13.735+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): hello_world_task> on 2025-08-13 00:00:00+00:00
+[2025-08-14T00:20:13.745+0000] {standard_task_runner.py:60} INFO - Started process 251 to run task
+[2025-08-14T00:20:13.750+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'example_hello_world', 'hello_world_task', 'scheduled__2025-08-13T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/example_dag.py', '--cfg-path', '/tmp/tmpkn3m5wxf']
+[2025-08-14T00:20:13.757+0000] {standard_task_runner.py:88} INFO - Job 6: Subtask hello_world_task
+[2025-08-14T00:20:13.857+0000] {task_command.py:423} INFO - Running <TaskInstance: example_hello_world.hello_world_task scheduled__2025-08-13T00:00:00+00:00 [running]> on host defe5cc93ecc
+[2025-08-14T00:20:14.026+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='example_hello_world' AIRFLOW_CTX_TASK_ID='hello_world_task' AIRFLOW_CTX_EXECUTION_DATE='2025-08-13T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-08-13T00:00:00+00:00'
+[2025-08-14T00:20:14.030+0000] {logging_mixin.py:188} INFO - Hello World from Airflow!
+[2025-08-14T00:20:14.031+0000] {python.py:201} INFO - Done. Returned value was: Hello World!
+[2025-08-14T00:20:14.095+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=example_hello_world, task_id=hello_world_task, execution_date=20250813T000000, start_date=20250814T002013, end_date=20250814T002014
+[2025-08-14T00:20:14.130+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-08-14T00:20:14.184+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
