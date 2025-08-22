@@ -1,0 +1,26 @@
+[2025-08-15T22:08:21.907+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bronze_to_silver_dag.transform_pokemon_moves manual__2025-08-15T22:08:13.582290+00:00 [queued]>
+[2025-08-15T22:08:21.915+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bronze_to_silver_dag.transform_pokemon_moves manual__2025-08-15T22:08:13.582290+00:00 [queued]>
+[2025-08-15T22:08:21.916+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2025-08-15T22:08:21.929+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): transform_pokemon_moves> on 2025-08-15 22:08:13.582290+00:00
+[2025-08-15T22:08:21.938+0000] {standard_task_runner.py:60} INFO - Started process 5548 to run task
+[2025-08-15T22:08:21.943+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'bronze_to_silver_dag', 'transform_pokemon_moves', 'manual__2025-08-15T22:08:13.582290+00:00', '--job-id', '28', '--raw', '--subdir', 'DAGS_FOLDER/bronze-to-silver.py', '--cfg-path', '/tmp/tmpk0hb943q']
+[2025-08-15T22:08:21.946+0000] {standard_task_runner.py:88} INFO - Job 28: Subtask transform_pokemon_moves
+[2025-08-15T22:08:21.997+0000] {task_command.py:423} INFO - Running <TaskInstance: bronze_to_silver_dag.transform_pokemon_moves manual__2025-08-15T22:08:13.582290+00:00 [running]> on host 509145dd7739
+[2025-08-15T22:08:22.069+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='bronze_to_silver_dag' AIRFLOW_CTX_TASK_ID='transform_pokemon_moves' AIRFLOW_CTX_EXECUTION_DATE='2025-08-15T22:08:13.582290+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-15T22:08:13.582290+00:00'
+[2025-08-15T22:08:26.098+0000] {python.py:201} INFO - Done. Returned value was:         pokemon_id pokemon_name  ... learn_method         version_group
+0                1    bulbasaur  ...          egg           gold-silver
+1                1    bulbasaur  ...          egg               crystal
+2                1    bulbasaur  ...      machine              red-blue
+3                1    bulbasaur  ...      machine                yellow
+4                1    bulbasaur  ...        tutor               emerald
+...            ...          ...  ...          ...                   ...
+160932          99      kingler  ...      machine          sword-shield
+160933          99      kingler  ...        tutor  ultra-sun-ultra-moon
+160934          99      kingler  ...      machine          sword-shield
+160935          99      kingler  ...        tutor  ultra-sun-ultra-moon
+160936          99      kingler  ...      machine          sword-shield
+
+[160937 rows x 6 columns]
+[2025-08-15T22:08:26.219+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=bronze_to_silver_dag, task_id=transform_pokemon_moves, execution_date=20250815T220813, start_date=20250815T220821, end_date=20250815T220826
+[2025-08-15T22:08:26.258+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-08-15T22:08:26.280+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

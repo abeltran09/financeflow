@@ -1,0 +1,723 @@
+[2025-08-14T21:18:09.335+0000] {processor.py:161} INFO - Started process (PID=1933) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:09.337+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:18:09.339+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:18:09.338+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:09.632+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:18:09.622+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/poke_ingestion_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 46, in <module>
+    poke = get_pokemon()
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 35, in get_pokemon
+    current_pokemon_id = int(current_number_pokemon_id())
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 24, in current_number_pokemon_id
+    with open('../pokemon_count.txt', 'r') as file:
+FileNotFoundError: [Errno 2] No such file or directory: '../pokemon_count.txt'
+[2025-08-14T21:18:09.636+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:09.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.325 seconds
+[2025-08-14T21:18:12.752+0000] {processor.py:161} INFO - Started process (PID=1938) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:12.753+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:18:12.754+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:18:12.754+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:12.879+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:18:12.868+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/poke_ingestion_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 62, in <module>
+    poke = get_pokemon()
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 51, in get_pokemon
+    current_pokemon_id = int(current_number_pokemon_id())
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 27, in current_number_pokemon_id
+    with open(POKEMON_COUNT_FILE, 'r') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/path/to/pokemon_count.txt'
+[2025-08-14T21:18:12.883+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:12.903+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.154 seconds
+[2025-08-14T21:18:43.343+0000] {processor.py:161} INFO - Started process (PID=1954) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:43.345+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:18:43.348+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:18:43.348+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:43.449+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:18:43.442+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/poke_ingestion_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 62, in <module>
+    poke = get_pokemon()
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 51, in get_pokemon
+    current_pokemon_id = int(current_number_pokemon_id())
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 27, in current_number_pokemon_id
+    with open(POKEMON_COUNT_FILE, 'r') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/path/to/pokemon_count.txt'
+[2025-08-14T21:18:43.451+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:18:43.467+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.127 seconds
+[2025-08-14T21:19:00.688+0000] {processor.py:161} INFO - Started process (PID=1959) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:00.693+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:19:00.696+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:00.695+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:00.831+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:00.825+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/poke_ingestion_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/poke_ingestion_dag.py", line 68, in <module>
+    poke = get_pokemon()
+NameError: name 'get_pokemon' is not defined
+[2025-08-14T21:19:00.833+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:00.857+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.174 seconds
+[2025-08-14T21:19:21.159+0000] {processor.py:161} INFO - Started process (PID=1975) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:21.161+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:19:21.163+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:21.163+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:21.307+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:21.483+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:21.483+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:pokemon_ingestion_dag
+[2025-08-14T21:19:21.495+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:21.494+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:pokemon_ingestion_dag
+[2025-08-14T21:19:21.503+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:21.502+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:pokemon_ingestion_dag
+[2025-08-14T21:19:21.504+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:21.504+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:19:21.515+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:21.515+0000] {dag.py:3058} INFO - Creating ORM DAG for pokemon_ingestion_dag
+[2025-08-14T21:19:21.526+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:21.526+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:19:21.548+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.391 seconds
+[2025-08-14T21:19:51.690+0000] {processor.py:161} INFO - Started process (PID=1991) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:51.691+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:19:51.692+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:51.692+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:51.759+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:19:51.782+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:51.782+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:19:51.800+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:19:51.800+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:19:51.826+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.139 seconds
+[2025-08-14T21:20:22.190+0000] {processor.py:161} INFO - Started process (PID=2007) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:20:22.191+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:20:22.192+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:20:22.192+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:20:22.271+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:20:22.293+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:20:22.293+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:20:22.311+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:20:22.311+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:20:22.332+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.145 seconds
+[2025-08-14T21:20:52.769+0000] {processor.py:161} INFO - Started process (PID=2023) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:20:52.771+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:20:52.773+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:20:52.772+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:20:52.856+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:20:52.877+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:20:52.877+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:20:52.894+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:20:52.894+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:20:52.911+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.145 seconds
+[2025-08-14T21:21:23.381+0000] {processor.py:161} INFO - Started process (PID=2039) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:21:23.383+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:21:23.384+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:21:23.383+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:21:23.467+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:21:23.491+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:21:23.490+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:21:23.509+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:21:23.509+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:21:23.532+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.154 seconds
+[2025-08-14T21:21:53.745+0000] {processor.py:161} INFO - Started process (PID=2054) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:21:53.746+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:21:53.747+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:21:53.747+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:21:53.815+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:21:53.840+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:21:53.840+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:21:53.860+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:21:53.860+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:21:53.880+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.138 seconds
+[2025-08-14T21:22:24.402+0000] {processor.py:161} INFO - Started process (PID=2070) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:22:24.404+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:22:24.405+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:22:24.405+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:22:24.502+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:22:24.525+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:22:24.524+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:22:24.543+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:22:24.543+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:22:24.564+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.164 seconds
+[2025-08-14T21:22:54.982+0000] {processor.py:161} INFO - Started process (PID=2086) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:22:54.985+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:22:54.987+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:22:54.987+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:22:55.094+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:22:55.115+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:22:55.115+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:22:55.133+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:22:55.133+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:22:55.150+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.173 seconds
+[2025-08-14T21:23:25.693+0000] {processor.py:161} INFO - Started process (PID=2102) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:23:25.694+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:23:25.696+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:23:25.696+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:23:25.786+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:23:25.809+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:23:25.808+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:23:25.832+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:23:25.832+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:23:25.851+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.160 seconds
+[2025-08-14T21:23:56.126+0000] {processor.py:161} INFO - Started process (PID=2118) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:23:56.128+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:23:56.131+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:23:56.130+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:23:56.235+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:23:56.266+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:23:56.265+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:23:56.286+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:23:56.286+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:23:56.309+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.187 seconds
+[2025-08-14T21:24:26.777+0000] {processor.py:161} INFO - Started process (PID=2134) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:24:26.779+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:24:26.780+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:24:26.780+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:24:26.876+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:24:26.896+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:24:26.896+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:24:26.913+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:24:26.913+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:24:26.934+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.160 seconds
+[2025-08-14T21:24:57.184+0000] {processor.py:161} INFO - Started process (PID=2150) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:24:57.186+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:24:57.187+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:24:57.186+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:24:57.271+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:24:57.294+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:24:57.294+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:24:57.315+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:24:57.314+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:24:57.348+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.166 seconds
+[2025-08-14T21:25:27.694+0000] {processor.py:161} INFO - Started process (PID=2166) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:25:27.696+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:25:27.698+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:25:27.697+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:25:27.798+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:25:27.821+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:25:27.821+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:25:27.843+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:25:27.843+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:25:27.863+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.171 seconds
+[2025-08-14T21:25:58.270+0000] {processor.py:161} INFO - Started process (PID=2183) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:25:58.271+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:25:58.273+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:25:58.272+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:25:58.368+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:25:58.392+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:25:58.392+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:25:58.415+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:25:58.415+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:25:58.438+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.171 seconds
+[2025-08-14T21:26:28.659+0000] {processor.py:161} INFO - Started process (PID=2199) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:26:28.661+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:26:28.662+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:26:28.662+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:26:28.745+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:26:28.772+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:26:28.772+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:26:28.792+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:26:28.792+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:26:28.814+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.158 seconds
+[2025-08-14T21:26:59.259+0000] {processor.py:161} INFO - Started process (PID=2215) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:26:59.261+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:26:59.263+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:26:59.262+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:26:59.372+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:26:59.401+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:26:59.400+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:26:59.425+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:26:59.425+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:26:59.453+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.198 seconds
+[2025-08-14T21:27:29.622+0000] {processor.py:161} INFO - Started process (PID=2231) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:27:29.623+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:27:29.626+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:27:29.625+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:27:29.743+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:27:29.769+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:27:29.768+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:27:29.790+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:27:29.790+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:27:29.811+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.193 seconds
+[2025-08-14T21:28:00.255+0000] {processor.py:161} INFO - Started process (PID=2248) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:28:00.257+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:28:00.258+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:28:00.258+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:28:00.346+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:28:00.370+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:28:00.370+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:28:00.390+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:28:00.390+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:28:00.408+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.156 seconds
+[2025-08-14T21:28:30.881+0000] {processor.py:161} INFO - Started process (PID=2264) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:28:30.882+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:28:30.884+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:28:30.883+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:28:30.984+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:28:31.008+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:28:31.008+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:28:31.027+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:28:31.027+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:28:31.046+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.169 seconds
+[2025-08-14T21:29:01.487+0000] {processor.py:161} INFO - Started process (PID=2280) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:29:01.488+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:29:01.490+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:29:01.489+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:29:01.580+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:29:01.603+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:29:01.603+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:29:01.621+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:29:01.621+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:29:01.647+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.164 seconds
+[2025-08-14T21:29:31.984+0000] {processor.py:161} INFO - Started process (PID=2296) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:29:31.986+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:29:31.987+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:29:31.986+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:29:32.064+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:29:32.088+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:29:32.088+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:29:32.106+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:29:32.106+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:29:32.140+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.159 seconds
+[2025-08-14T21:30:02.637+0000] {processor.py:161} INFO - Started process (PID=2312) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:30:02.639+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:30:02.640+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:30:02.640+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:30:02.732+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:30:02.752+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:30:02.752+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:30:02.769+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:30:02.769+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:30:02.792+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.158 seconds
+[2025-08-14T21:30:33.303+0000] {processor.py:161} INFO - Started process (PID=2328) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:30:33.304+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:30:33.305+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:30:33.305+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:30:33.382+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:30:33.405+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:30:33.405+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:30:33.423+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:30:33.423+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:30:33.443+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.142 seconds
+[2025-08-14T21:31:03.669+0000] {processor.py:161} INFO - Started process (PID=2344) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:31:03.670+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:31:03.671+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:31:03.670+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:31:03.730+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:31:03.753+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:31:03.753+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:31:03.771+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:31:03.770+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:31:03.795+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.129 seconds
+[2025-08-14T21:31:34.181+0000] {processor.py:161} INFO - Started process (PID=2360) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:31:34.183+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:31:34.185+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:31:34.185+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:31:34.291+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:31:34.318+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:31:34.317+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:31:34.344+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:31:34.343+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:31:34.359+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.184 seconds
+[2025-08-14T21:32:04.805+0000] {processor.py:161} INFO - Started process (PID=2376) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:32:04.807+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:32:04.808+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:32:04.808+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:32:04.914+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:32:04.935+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:32:04.935+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:32:04.951+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:32:04.951+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:32:04.972+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.169 seconds
+[2025-08-14T21:32:35.427+0000] {processor.py:161} INFO - Started process (PID=2392) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:32:35.428+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:32:35.430+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:32:35.429+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:32:35.515+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:32:35.539+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:32:35.538+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:32:35.559+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:32:35.559+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:32:35.577+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.154 seconds
+[2025-08-14T21:33:05.809+0000] {processor.py:161} INFO - Started process (PID=2408) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:05.812+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:33:05.813+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:05.813+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:05.920+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:05.943+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:05.943+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:33:05.963+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:05.963+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:33:05.995+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.190 seconds
+[2025-08-14T21:33:21.515+0000] {processor.py:161} INFO - Started process (PID=2424) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:21.517+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:33:21.518+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:21.517+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:21.641+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:21.672+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:21.672+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:33:21.692+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:21.692+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:33:21.746+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.234 seconds
+[2025-08-14T21:33:49.907+0000] {processor.py:161} INFO - Started process (PID=2440) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:49.909+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:33:49.911+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:49.910+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:50.061+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:33:50.091+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:50.090+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:33:50.114+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:33:50.114+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:33:50.145+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.243 seconds
+[2025-08-14T21:34:20.611+0000] {processor.py:161} INFO - Started process (PID=2455) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:34:20.613+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:34:20.614+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:34:20.614+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:34:20.706+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:34:20.728+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:34:20.728+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:34:20.746+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:34:20.746+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:34:20.761+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.153 seconds
+[2025-08-14T21:34:51.179+0000] {processor.py:161} INFO - Started process (PID=2471) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:34:51.180+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:34:51.181+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:34:51.181+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:34:51.337+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:34:51.361+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:34:51.361+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:34:51.378+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:34:51.378+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:34:51.398+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.222 seconds
+[2025-08-14T21:35:21.879+0000] {processor.py:161} INFO - Started process (PID=2488) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:35:21.881+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:35:21.882+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:35:21.882+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:35:21.967+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:35:21.991+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:35:21.991+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:35:22.010+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:35:22.010+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:35:22.030+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.153 seconds
+[2025-08-14T21:35:52.461+0000] {processor.py:161} INFO - Started process (PID=2504) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:35:52.463+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:35:52.464+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:35:52.463+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:35:52.569+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:35:52.592+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:35:52.592+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:35:52.610+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:35:52.610+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:35:52.634+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.175 seconds
+[2025-08-14T21:36:22.784+0000] {processor.py:161} INFO - Started process (PID=2520) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:22.785+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:36:22.786+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:22.786+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:22.882+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:22.906+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:22.905+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:36:22.925+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:22.924+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:36:22.944+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.165 seconds
+[2025-08-14T21:36:53.427+0000] {processor.py:161} INFO - Started process (PID=2536) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:53.428+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:36:53.430+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:53.429+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:53.503+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:53.526+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:53.526+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:36:53.544+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:53.544+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:36:53.564+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.140 seconds
+[2025-08-14T21:36:56.672+0000] {processor.py:161} INFO - Started process (PID=2541) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:56.674+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:36:56.675+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:56.675+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:56.785+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:36:56.809+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:56.809+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:36:56.827+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:36:56.827+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:36:56.858+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.188 seconds
+[2025-08-14T21:37:27.353+0000] {processor.py:161} INFO - Started process (PID=2557) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:37:27.356+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:37:27.358+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:37:27.358+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:37:27.450+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:37:27.471+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:37:27.471+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:37:27.489+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:37:27.488+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:37:27.505+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.157 seconds
+[2025-08-14T21:37:57.972+0000] {processor.py:161} INFO - Started process (PID=2573) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:37:57.974+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:37:57.975+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:37:57.975+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:37:58.075+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:37:58.102+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:37:58.102+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:37:58.124+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:37:58.123+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:37:58.144+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.176 seconds
+[2025-08-14T21:38:28.564+0000] {processor.py:161} INFO - Started process (PID=2589) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:38:28.566+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:38:28.567+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:38:28.567+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:38:28.662+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:38:28.685+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:38:28.685+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:38:28.703+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:38:28.702+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:38:28.723+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.162 seconds
+[2025-08-14T21:38:59.113+0000] {processor.py:161} INFO - Started process (PID=2605) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:38:59.114+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:38:59.115+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:38:59.115+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:38:59.184+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:38:59.205+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:38:59.205+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:38:59.223+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:38:59.223+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:38:59.246+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.136 seconds
+[2025-08-14T21:39:29.657+0000] {processor.py:161} INFO - Started process (PID=2621) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:39:29.658+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:39:29.660+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:39:29.659+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:39:29.747+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:39:29.771+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:39:29.771+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:39:29.791+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:39:29.791+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:39:29.823+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.169 seconds
+[2025-08-14T21:40:00.290+0000] {processor.py:161} INFO - Started process (PID=2637) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:40:00.292+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:40:00.293+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:40:00.293+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:40:00.382+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:40:00.409+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:40:00.409+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:40:00.428+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:40:00.427+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:40:00.461+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.175 seconds
+[2025-08-14T21:40:30.638+0000] {processor.py:161} INFO - Started process (PID=2654) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:40:30.640+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:40:30.642+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:40:30.642+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:40:30.782+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:40:30.804+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:40:30.803+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:40:30.822+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:40:30.822+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:40:30.849+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.216 seconds
+[2025-08-14T21:42:01.384+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:42:01.387+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:42:01.390+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:42:01.389+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:42:01.565+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:42:01.711+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:42:01.710+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:42:01.732+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:42:01.732+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:42:01.759+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.390 seconds
+[2025-08-14T21:42:32.167+0000] {processor.py:161} INFO - Started process (PID=197) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:42:32.168+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:42:32.169+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:42:32.169+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:42:32.261+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:42:32.287+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:42:32.286+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:42:32.306+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:42:32.306+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:42:32.323+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.161 seconds
+[2025-08-14T21:43:02.691+0000] {processor.py:161} INFO - Started process (PID=213) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:43:02.693+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:43:02.694+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:43:02.694+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:43:02.785+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:43:02.821+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:43:02.820+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:43:02.849+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:43:02.848+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 18:00:00+00:00, run_after=2025-08-14 20:00:00+00:00
+[2025-08-14T21:43:02.877+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.190 seconds
+[2025-08-14T21:43:33.309+0000] {processor.py:161} INFO - Started process (PID=231) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:43:33.319+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:43:33.322+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:43:33.321+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:43:33.590+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:43:33.657+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:43:33.657+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:43:33.691+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:43:33.691+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:43:33.716+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.418 seconds
+[2025-08-14T21:44:04.121+0000] {processor.py:161} INFO - Started process (PID=249) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:44:04.124+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:44:04.126+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:44:04.126+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:44:04.218+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:44:04.242+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:44:04.242+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:44:04.260+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:44:04.260+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:44:04.276+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.159 seconds
+[2025-08-14T21:44:34.717+0000] {processor.py:161} INFO - Started process (PID=266) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:44:34.719+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:44:34.720+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:44:34.720+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:44:34.811+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:44:34.836+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:44:34.836+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:44:34.857+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:44:34.857+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:44:34.875+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.161 seconds
+[2025-08-14T21:45:05.292+0000] {processor.py:161} INFO - Started process (PID=282) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:45:05.293+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:45:05.295+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:45:05.294+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:45:05.379+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:45:05.402+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:45:05.402+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:45:05.421+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:45:05.421+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:45:05.439+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.151 seconds
+[2025-08-14T21:45:35.856+0000] {processor.py:161} INFO - Started process (PID=298) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:45:35.858+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:45:35.859+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:45:35.859+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:45:35.968+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:45:35.998+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:45:35.998+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:45:36.023+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:45:36.023+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:45:36.045+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.191 seconds
+[2025-08-14T21:46:02.419+0000] {processor.py:161} INFO - Started process (PID=315) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:46:02.421+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:46:02.422+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:46:02.422+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:46:02.563+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:46:02.589+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:46:02.589+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:46:02.613+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:46:02.612+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:46:02.648+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.232 seconds
+[2025-08-14T21:46:32.899+0000] {processor.py:161} INFO - Started process (PID=331) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:46:32.901+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:46:32.903+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:46:32.903+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:46:33.017+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:46:33.058+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:46:33.057+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:46:33.086+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:46:33.085+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:46:33.108+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.213 seconds
+[2025-08-14T21:47:03.640+0000] {processor.py:161} INFO - Started process (PID=347) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:47:03.642+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:47:03.643+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:47:03.643+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:47:03.739+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:47:03.762+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:47:03.761+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:47:03.786+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:47:03.786+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:47:03.811+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.174 seconds
+[2025-08-14T21:47:21.934+0000] {processor.py:161} INFO - Started process (PID=364) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:47:21.935+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:47:21.936+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:47:21.936+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:47:22.051+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:47:22.073+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:47:22.072+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:47:22.091+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:47:22.091+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:47:22.119+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.187 seconds
+[2025-08-14T21:48:10.590+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:48:10.592+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:48:10.593+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:48:10.593+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:48:10.839+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:48:10.982+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:48:10.982+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:48:11.007+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:48:11.007+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:48:11.038+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.452 seconds
+[2025-08-14T21:48:41.431+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:48:41.433+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:48:41.435+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:48:41.435+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:48:41.523+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:48:41.548+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:48:41.548+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:48:41.568+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:48:41.568+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:48:41.584+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.157 seconds
+[2025-08-14T21:49:11.993+0000] {processor.py:161} INFO - Started process (PID=217) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:49:11.995+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:49:11.997+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:49:11.996+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:49:12.089+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:49:12.114+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:49:12.114+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:49:12.136+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:49:12.135+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:49:12.159+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.171 seconds
+[2025-08-14T21:49:42.624+0000] {processor.py:161} INFO - Started process (PID=233) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:49:42.626+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:49:42.628+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:49:42.627+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:49:42.724+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:49:42.750+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:49:42.750+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:49:42.771+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:49:42.771+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:49:42.790+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.169 seconds
+[2025-08-14T21:50:13.241+0000] {processor.py:161} INFO - Started process (PID=257) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:50:13.242+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:50:13.247+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:50:13.247+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:50:13.336+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:50:13.358+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:50:13.357+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:50:13.377+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:50:13.376+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:50:13.391+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.154 seconds
+[2025-08-14T21:50:43.781+0000] {processor.py:161} INFO - Started process (PID=273) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:50:43.782+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:50:43.784+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:50:43.783+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:50:43.908+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:50:43.931+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:50:43.931+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:50:43.951+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:50:43.951+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:50:43.970+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.193 seconds
+[2025-08-14T21:51:08.281+0000] {processor.py:161} INFO - Started process (PID=283) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:51:08.283+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:51:08.284+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:51:08.284+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:51:08.407+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:51:08.429+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:51:08.429+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:51:08.449+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:51:08.448+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:51:08.474+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.195 seconds
+[2025-08-14T21:51:55.527+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:51:55.530+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:51:55.532+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:51:55.531+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:51:55.752+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:51:55.901+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:51:55.901+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:51:55.926+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:51:55.926+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:51:55.954+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.434 seconds
+[2025-08-14T21:52:26.324+0000] {processor.py:161} INFO - Started process (PID=198) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:52:26.326+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:52:26.327+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:52:26.327+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:52:26.425+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:52:26.450+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:52:26.450+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:52:26.471+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:52:26.471+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:52:26.488+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.167 seconds
+[2025-08-14T21:52:56.901+0000] {processor.py:161} INFO - Started process (PID=216) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:52:56.903+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:52:56.904+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:52:56.904+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:52:57.010+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:52:57.041+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:52:57.040+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:52:57.067+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:52:57.066+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:52:57.094+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.196 seconds
+[2025-08-14T21:53:27.464+0000] {processor.py:161} INFO - Started process (PID=232) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:53:27.466+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:53:27.467+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:53:27.467+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:53:27.589+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:53:27.616+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:53:27.616+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:53:27.638+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:53:27.638+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:53:27.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.199 seconds
+[2025-08-14T21:53:58.116+0000] {processor.py:161} INFO - Started process (PID=248) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:53:58.118+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:53:58.119+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:53:58.119+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:53:58.204+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:53:58.229+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:53:58.229+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:53:58.249+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:53:58.249+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:53:58.266+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.153 seconds
+[2025-08-14T21:54:28.706+0000] {processor.py:161} INFO - Started process (PID=264) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:54:28.707+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:54:28.709+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:54:28.709+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:54:28.801+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:54:28.824+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:54:28.824+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:54:28.844+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:54:28.844+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:54:28.863+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.160 seconds
+[2025-08-14T21:54:50.158+0000] {processor.py:161} INFO - Started process (PID=280) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:54:50.159+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:54:50.161+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:54:50.160+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:54:50.266+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:54:50.289+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:54:50.289+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:54:50.310+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:54:50.310+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:54:50.335+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.179 seconds
+[2025-08-14T21:56:49.142+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:56:49.143+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:56:49.145+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:56:49.144+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:56:49.305+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:56:49.443+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:56:49.443+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:56:49.468+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:56:49.467+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:56:49.497+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.360 seconds
+[2025-08-14T21:57:19.933+0000] {processor.py:161} INFO - Started process (PID=197) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:57:19.935+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:57:19.936+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:57:19.936+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:57:20.024+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:57:20.049+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:57:20.049+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:57:20.069+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:57:20.069+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:57:20.090+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.160 seconds
+[2025-08-14T21:57:50.543+0000] {processor.py:161} INFO - Started process (PID=215) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:57:50.544+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:57:50.545+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:57:50.545+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:57:50.652+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:57:50.678+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:57:50.677+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:57:50.698+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:57:50.698+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:57:50.719+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.180 seconds
+[2025-08-14T21:58:21.102+0000] {processor.py:161} INFO - Started process (PID=231) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:58:21.103+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:58:21.104+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:58:21.104+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:58:21.206+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:58:21.235+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:58:21.234+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:58:21.257+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:58:21.257+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:58:21.279+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.182 seconds
+[2025-08-14T21:58:51.740+0000] {processor.py:161} INFO - Started process (PID=247) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:58:51.741+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:58:51.743+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:58:51.742+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:58:51.835+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:58:51.862+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:58:51.862+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:58:51.886+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:58:51.886+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:58:51.909+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.173 seconds
+[2025-08-14T21:59:22.368+0000] {processor.py:161} INFO - Started process (PID=263) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:59:22.369+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:59:22.371+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:59:22.371+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:59:22.546+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:59:22.625+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:59:22.625+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:59:22.686+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:59:22.685+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:59:22.724+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.362 seconds
+[2025-08-14T21:59:53.094+0000] {processor.py:161} INFO - Started process (PID=279) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:59:53.095+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T21:59:53.096+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:59:53.096+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:59:53.194+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T21:59:53.218+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:59:53.217+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T21:59:53.236+0000] {logging_mixin.py:188} INFO - [2025-08-14T21:59:53.235+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 20:00:00+00:00, run_after=2025-08-14 22:00:00+00:00
+[2025-08-14T21:59:53.252+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.161 seconds
+[2025-08-14T22:00:23.641+0000] {processor.py:161} INFO - Started process (PID=297) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:00:23.642+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:00:23.643+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:00:23.643+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:00:23.735+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:00:23.760+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:00:23.759+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:00:23.779+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:00:23.778+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:00:23.795+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.160 seconds
+[2025-08-14T22:00:54.210+0000] {processor.py:161} INFO - Started process (PID=313) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:00:54.212+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:00:54.213+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:00:54.212+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:00:54.299+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:00:54.323+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:00:54.323+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:00:54.342+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:00:54.342+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:00:54.358+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.152 seconds
+[2025-08-14T22:01:24.789+0000] {processor.py:161} INFO - Started process (PID=329) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:01:24.794+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:01:24.798+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:01:24.797+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:01:25.057+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:01:25.092+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:01:25.092+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:01:25.128+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:01:25.128+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:01:25.159+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.380 seconds
+[2025-08-14T22:01:55.597+0000] {processor.py:161} INFO - Started process (PID=345) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:01:55.598+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:01:55.599+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:01:55.599+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:01:55.689+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:01:55.715+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:01:55.714+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:01:55.734+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:01:55.733+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:01:55.750+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.157 seconds
+[2025-08-14T22:02:26.189+0000] {processor.py:161} INFO - Started process (PID=361) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:02:26.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:02:26.192+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:02:26.191+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:02:26.287+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:02:26.314+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:02:26.314+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:02:26.333+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:02:26.333+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:02:26.351+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.166 seconds
+[2025-08-14T22:02:56.782+0000] {processor.py:161} INFO - Started process (PID=377) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:02:56.785+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:02:56.786+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:02:56.786+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:02:56.877+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:02:56.902+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:02:56.901+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:02:56.920+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:02:56.920+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:02:56.936+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.157 seconds
+[2025-08-14T22:03:27.335+0000] {processor.py:161} INFO - Started process (PID=394) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:03:27.345+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:03:27.347+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:03:27.346+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:03:27.449+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:03:27.474+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:03:27.473+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:03:27.495+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:03:27.495+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:03:27.514+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.183 seconds
+[2025-08-14T22:03:58.036+0000] {processor.py:161} INFO - Started process (PID=410) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:03:58.038+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:03:58.039+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:03:58.039+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:03:58.126+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:03:58.148+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:03:58.148+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:03:58.168+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:03:58.168+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:03:58.184+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.151 seconds
+[2025-08-14T22:04:28.649+0000] {processor.py:161} INFO - Started process (PID=426) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:04:28.650+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:04:28.651+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:04:28.651+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:04:28.738+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:04:28.762+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:04:28.762+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:04:28.783+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:04:28.782+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:04:28.800+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.154 seconds
+[2025-08-14T22:04:59.241+0000] {processor.py:161} INFO - Started process (PID=442) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:04:59.243+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:04:59.244+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:04:59.244+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:04:59.345+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:04:59.372+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:04:59.372+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:04:59.393+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:04:59.392+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:04:59.409+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.172 seconds
+[2025-08-14T22:05:29.813+0000] {processor.py:161} INFO - Started process (PID=458) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:05:29.814+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:05:29.816+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:05:29.815+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:05:29.903+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:05:29.929+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:05:29.929+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:05:29.947+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:05:29.947+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:05:29.965+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.156 seconds
+[2025-08-14T22:06:00.414+0000] {processor.py:161} INFO - Started process (PID=474) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:06:00.416+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:06:00.417+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:06:00.417+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:06:00.505+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:06:00.530+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:06:00.530+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:06:00.554+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:06:00.553+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:06:00.573+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.164 seconds
+[2025-08-14T22:06:30.957+0000] {processor.py:161} INFO - Started process (PID=490) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:06:30.959+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:06:30.960+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:06:30.959+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:06:31.037+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:06:31.059+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:06:31.059+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:06:31.077+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:06:31.076+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:06:31.094+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.140 seconds
+[2025-08-14T22:07:01.584+0000] {processor.py:161} INFO - Started process (PID=506) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:07:01.586+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:07:01.587+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:07:01.587+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:07:01.674+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:07:01.697+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:07:01.697+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:07:01.717+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:07:01.717+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:07:01.734+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.154 seconds
+[2025-08-14T22:07:32.154+0000] {processor.py:161} INFO - Started process (PID=522) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:07:32.155+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:07:32.157+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:07:32.156+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:07:32.253+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:07:32.281+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:07:32.280+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:07:32.300+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:07:32.300+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:07:32.325+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.176 seconds
+[2025-08-14T22:08:02.732+0000] {processor.py:161} INFO - Started process (PID=539) to work on /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:08:02.734+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/poke_ingestion_dag.py for tasks to queue
+[2025-08-14T22:08:02.736+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:08:02.736+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:08:02.832+0000] {processor.py:840} INFO - DAG(s) 'pokemon_ingestion_dag' retrieved from /opt/airflow/dags/poke_ingestion_dag.py
+[2025-08-14T22:08:02.856+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:08:02.856+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-14T22:08:02.875+0000] {logging_mixin.py:188} INFO - [2025-08-14T22:08:02.875+0000] {dag.py:3823} INFO - Setting next_dagrun for pokemon_ingestion_dag to 2025-08-14 22:00:00+00:00, run_after=2025-08-15 00:00:00+00:00
+[2025-08-14T22:08:02.890+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/poke_ingestion_dag.py took 0.161 seconds
