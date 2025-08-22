@@ -1,0 +1,30 @@
+[2025-08-15T20:15:17.728+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: bronze_to_silver_dag.load_to_postgres scheduled__2025-08-14T00:00:00+00:00 [queued]>
+[2025-08-15T20:15:17.737+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: bronze_to_silver_dag.load_to_postgres scheduled__2025-08-14T00:00:00+00:00 [queued]>
+[2025-08-15T20:15:17.738+0000] {taskinstance.py:2170} INFO - Starting attempt 2 of 2
+[2025-08-15T20:15:17.751+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): load_to_postgres> on 2025-08-14 00:00:00+00:00
+[2025-08-15T20:15:17.756+0000] {standard_task_runner.py:60} INFO - Started process 659 to run task
+[2025-08-15T20:15:17.760+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'bronze_to_silver_dag', 'load_to_postgres', 'scheduled__2025-08-14T00:00:00+00:00', '--job-id', '21', '--raw', '--subdir', 'DAGS_FOLDER/bronze-to-silver.py', '--cfg-path', '/tmp/tmpswq1xhce']
+[2025-08-15T20:15:17.763+0000] {standard_task_runner.py:88} INFO - Job 21: Subtask load_to_postgres
+[2025-08-15T20:15:17.824+0000] {task_command.py:423} INFO - Running <TaskInstance: bronze_to_silver_dag.load_to_postgres scheduled__2025-08-14T00:00:00+00:00 [running]> on host 509145dd7739
+[2025-08-15T20:15:17.902+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='bronze_to_silver_dag' AIRFLOW_CTX_TASK_ID='load_to_postgres' AIRFLOW_CTX_EXECUTION_DATE='2025-08-14T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-08-14T00:00:00+00:00'
+[2025-08-15T20:15:17.972+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/bronze-to-silver.py", line 79, in load_to_postgres
+    conn = hook.get_conn()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/providers/postgres/hooks/postgres.py", line 128, in get_conn
+    conn = deepcopy(self.connection or self.get_connection(conn_id))
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/hooks/base.py", line 82, in get_connection
+    conn = Connection.get_connection_from_secrets(conn_id)
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/connection.py", line 479, in get_connection_from_secrets
+    raise AirflowNotFoundException(f"The conn_id `{conn_id}` isn't defined")
+airflow.exceptions.AirflowNotFoundException: The conn_id `poke_postgres` isn't defined
+[2025-08-15T20:15:17.984+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=bronze_to_silver_dag, task_id=load_to_postgres, execution_date=20250814T000000, start_date=20250815T201517, end_date=20250815T201517
+[2025-08-15T20:15:17.998+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 21 for task load_to_postgres (The conn_id `poke_postgres` isn't defined; 659)
+[2025-08-15T20:15:18.016+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2025-08-15T20:15:18.041+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
